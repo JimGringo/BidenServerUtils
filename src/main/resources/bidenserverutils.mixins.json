@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "net.bidenserverutils.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"HidePlayerInList",
+		"HideJoinLeaveMessage",
+		"HiddenFromSpectators"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
